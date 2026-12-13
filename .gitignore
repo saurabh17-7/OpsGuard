@@ -1,0 +1,24 @@
+# TLS certificates and private keys
+tls/
+*.key
+*.pem
+
+# Local Kubernetes binaries
+kubectl
+minikube-linux-amd64
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment and secret files
+.env
+.env.*
+
+# Runtime files and logs
+logs/
+response
+*.log
+
+# Windows metadata
+*:Zone.Identifier
